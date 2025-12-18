@@ -1,0 +1,15 @@
+{
+  "agent_name": "Chat Agent",
+  "agent_id": "694418a3fb9128aba0f99a0d",
+  "test_message": "Hello! Can you tell me what you can help me with?",
+  "expected_purpose": "conversational_chat",
+  "timestamp": "2025-12-18T15:07:25.668900",
+  "is_valid_json": false,
+  "validation_errors": [
+    "Response is not valid JSON: Expecting value: line 1 column 1 (char 0)"
+  ],
+  "actual_response": {
+    "raw_text": "Hello there! I'm an AI assistant designed to help you with a wide variety of tasks and questions. I can assist you with:\n\n1. Information lookup and research\n2. Writing and editing support\n3. Problem-solving and brainstorming\n4. Answering questions on various topics\n5. Providing explanations and clarifications\n6. Offering suggestions and recommendations\n\nIs there anything specific you'd like help with today? Feel free to ask about anything, and I'll do my best to provide helpful and accurate information!"
+  },
+  "raw_response": "Hello there! I'm an AI assistant designed to help you with a wide variety of tasks and questions. I can assist you with:\n\n1. Information lookup and research\n2. Writing and editing support\n3. Problem-solving and brainstorming\n4. Answering questions on various topics\n5. Providing explanations and clarifications\n6. Offering suggestions and recommendations\n\nIs there anything specific you'd like help with today? Feel free to ask about anything, and I'll do my best to provide helpful and accurate information!"
+}

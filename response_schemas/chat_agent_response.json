@@ -1,0 +1,43 @@
+{
+  "agent_name": "Chat Agent",
+  "agent_id": "694418a3fb9128aba0f99a0d",
+  "agent_purpose": "conversational_chat",
+  "description": "Schema for Chat Agent conversational responses - returns text response with conversation context",
+  "response_schema": {
+    "status": "string (success|error)",
+    "result": {
+      "response": "string",
+      "action_taken": "string (optional)",
+      "data": "object (optional, any structured data)",
+      "suggestions": [
+        "string (optional)"
+      ]
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string (ISO)"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "response": "I've completed the task you requested",
+      "action_taken": "Processed the input and generated output",
+      "data": {
+        "key": "value"
+      },
+      "suggestions": [
+        "You might also want to try X"
+      ]
+    },
+    "metadata": {
+      "agent_name": "Chat Agent",
+      "timestamp": "2025-01-15T10:30:00Z"
+    }
+  },
+  "actual_test_response": {
+    "raw_text": "Hello there! I'm an AI assistant designed to help you with a wide variety of tasks and questions. I can assist you with:\n\n1. Information lookup and research\n2. Writing and editing support\n3. Problem-solving and brainstorming\n4. Answering questions on various topics\n5. Providing explanations and clarifications\n6. Offering suggestions and recommendations\n\nIs there anything specific you'd like help with today? Feel free to ask about anything, and I'll do my best to provide helpful and accurate information!"
+  },
+  "test_timestamp": "2025-12-18T15:07:25.670762",
+  "test_passed": false
+}
